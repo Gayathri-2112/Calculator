@@ -1,0 +1,26 @@
+h1{
+    color:black
+    background-color:gray;
+    font-size: 45px;
+    border-radius: 16px;;
+}
+button{
+    margin-left: 15px;
+    color: black;
+    background-color: lightgray;
+    border-radius: 25px;
+    font-size: 20px;
+    padding: 10px 20px;
+    outline: 1px black solid;
+}
+input{
+    color: black;
+    background-color:lightgrey;
+    border-radius: 25px;
+    font-size: 20px;
+    padding: 10px 20px;
+    outline: 1px black solid;
+}
+body{
+    background-color: whitesmoke;
+    text-align: center
